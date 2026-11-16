@@ -1,5 +1,3 @@
-230206009                     Hakan AKILLI          Bilgisayar Mühendisliği  
-
 Unity Proje Teknik Özet 
 
 Proje Hakkında: CUBE WARS 
