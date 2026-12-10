@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# GitHub Linguist: Dil istatistiğinde sadece kendi C# script'lerini say
+* linguist-vendored
+Assets/Scripts/*.cs linguist-vendored=false
+Assets/Scripts/**/*.cs linguist-vendored=false
