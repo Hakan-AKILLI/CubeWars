@@ -1,6 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# GitHub Linguist: Exclude Unity build ASPX & material files from language stats
+# GitHub Linguist: Exclude Unity build ASPX, layout (.wlt), and material files
 *.aspx linguist-detectable=false
+*.wlt linguist-detectable=false
 *.mat linguist-detectable=false
